@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Decorations: balloons + confetti (birthday theme) -->
+    <div class="decorations">
+        <div class="confetti"></div>
+        <div class="balloon" style="--color:#ff6b6b; left:8%; animation-delay:0s"></div>
+        <div class="balloon" style="--color:#ffcc5c; left:22%; animation-delay:0.6s"></div>
+        <div class="balloon" style="--color:#6bc1ff; left:40%; animation-delay:0.3s"></div>
+        <div class="balloon" style="--color:#9b8cff; left:60%; animation-delay:0.9s"></div>
+        <div class="balloon" style="--color:#7ee787; left:76%; animation-delay:0.2s"></div>
+        <div class="balloon" style="--color:#ff9bd1; left:88%; animation-delay:0.8s"></div>
+    </div>
+
+
+    <!-- หน้า 1 -->
+    <div id="page1" class="page active">
+        <div class="center-box">
+            <div class="title">Happy Birthday my AOM</div>
+            <button onclick="nextPage(2)">กดเพื่อเริ่ม 🎉</button>
+        </div>
+    </div>
+
+    <!-- หน้า 2 -->
+    <div id="page2" class="page">
+        <div class="center-box full">
+            <div class="title">ไมเคิ้ลมาแน้ววว!!!</div>
+            <img id="bearImg" src="/img/micheal1-removebg-preview.png" alt="Bear with lit candle">
+            <div id="blowStatus"></div>
+            <button id="blowBtn" onclick="blowCake()">เป่าเค้กเนยย 🎂</button>
+        </div>
+    </div>
+
+    <!-- หน้า 3 -->
+    <div id="page3" class="page">
+        <div class="center-box">
+            <div class="title">อีกสักรูป 💚</div>
+            <img src="/img/micheal2-removebg-preview.png">
+            <button onclick="nextPage(4)">ไปต่อ ➜</button>
+        </div>
+    </div>
+
+    <!-- หน้า 4: การ์ด -->
+    <div id="page4" class="page">
+        <div class="center-box full">
+            <div class="title">การ์ดอวยพร 💌</div>
+
+            <p>กดการ์ดเพื่อเปิดนะ</p>
+
+            <div class="ribbon">H A P P Y &nbsp; B I R T H D A Y</div>
+
+            <div class="card-container">
+                <div class="card" id="wishCard" role="button" aria-pressed="false">
+                    <div class="card-side front">
+                        <div class="card-content small-note">มีความสุขมาก ๆ นะคะ</div>
+                    </div>
+                    <div class="card-side back">
+                        <div class="card-content">
+                            <div id="greeting">
+                                <div class="greet-line">สุขสันต์วันเกิดนะพี่อ้อมมม!!</div>
+                                <div class="greet-line">อยู่แฮปปี้เบิร์ดเดย์กับเทอบวกอีกหนึ่งปีแน้ว ชยั้นรักเทอมากขึ้นในทุกๆวัน</div>
+                                <div class="greet-line">น้องยีนอยากให้เทอมีความสุขที่สุดในโลก มีความสุขเยอะๆ</div>
+                                <div class="greet-line">อยากให้เทอสุขภาพแข็งแรงไม่เจ็บไม่ป่วย เราจะได้อยู่ด้วยกันนานๆ</div>
+                                <div class="greet-line">เป็นอีกปีที่พี่อ้อมโตขึ้นแต่ไม่ต้องห่วง น้องยีนจะคอยซัพพอร์ตเทอทู้กกกก อย่าง</div>
+                                <div class="greet-line">ขอให้ทุกคนรอบตัวพี่อ้อมทำดีกับเทอ ใจดีกับเทอไม่ทำให้เทอเสียใจ</div>
+                                <div class="greet-line">ขอให้พี่อ้อมหัวเราะ ทำหน้าตลกๆ ทำตัวตลกๆ กับน้องยีนไปอีกนานแสนนาน</div>
+                                <div class="greet-line">น้องยีนขอให้อ้อมเป็นความสุขของน้องยีนแบบนี้ไปตลอด</div>
+                                <div class="greet-line">ขอให้อนาคตข้างหน้าของพี่อ้อมเต็มไปด้วยเรื่องที่มีความสุขเต็มไปหมด เยอะแยะเยอะแยะเนยนะ</div>
+                                <div class="greet-line">อีกอย่างขอให้ครอบครัวเทอ แม่ น้อง ป๊า อยู่ด้ววยกันอย่างมีความสุขไปนานนานเลยนะะะ</div>
+                                <div class="greet-line">น้องยีนจะอยู่กับพี่อ้อมตลอดไปเลยนะ อย่างที่เคยบอกไว้</div>
+                                <div class="greet-line">ชีวิตที่เหลือของน้องยีน น้องยีนยกให้พี่อ้อมนะ</div>
+                                <div class="greet-line">น้องยีนรักพี่อ้อมมากมากเลยนะ</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="cardNext" onclick="nextPage(6)">อ่านต่อ ➜</button>
+        </div>
+    </div>
+    <!-- END -->
+    <div id="page6" class="page">
+        <div class="center-box">
+            <div class="title">อีก 1 ปีหลังจากนี้เราจะเพิ่มความทรงจำสุดเจ๋งไปด้วยกันนะ 💚</div>
+            <div class="title">รักเทอที่สุดในโลกเนยนะ 💚</div>
+            <img src="/img/ginaom.jpg">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
