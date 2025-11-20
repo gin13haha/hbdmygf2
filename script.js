@@ -10,7 +10,7 @@ function nextPage(n) {
         const bear = document.getElementById('bearImg');
         const btn = document.getElementById('blowBtn');
         const status = document.getElementById('blowStatus');
-        if (bear) bear.src = '/img/micheal1-removebg-preview.png';
+        if (bear) bear.src = 'img/micheal1-removebg-preview.jpg';
         if (btn) { btn.textContent = 'เป่าเค้กเนยย 🎂'; btn.onclick = blowCake; btn.disabled = false; }
         if (status) status.textContent = '';
     }
@@ -50,7 +50,7 @@ function blowCake() {
     }
 
     // swap to unlit image
-    bear.src = '/img/micheal2-removebg-preview.png';
+    bear.src = 'img/micheal2-removebg-preview.jpg';
     // visual feedback
     if (status) status.textContent = 'เทียนดับแล้ว!';
     btn.textContent = 'ต่อไป ➜';
